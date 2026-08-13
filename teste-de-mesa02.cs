@@ -9,7 +9,7 @@ class Program
         while (a < 6)
         {
             v[a] = 10 * a;
-            Console.WriteLine(v[a]); // imprime a cada iteração: 20, 30, 40, 50
+            Console.WriteLine(v[a]); 
             a = a + 1;
         }
     }
